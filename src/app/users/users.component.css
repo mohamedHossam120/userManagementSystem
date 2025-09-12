@@ -1,0 +1,44 @@
+tr img{
+    width: 70px;
+    height: 60px;
+}
+tr td{
+    font-size: 14px;
+}
+td span{
+    color:rgba(254, 175, 0, 1);
+    padding-right: 15px;
+    cursor: pointer;
+}
+.table-responsive{
+    overflow: scroll;
+}
+@media (max-width: 768px) {
+  table.table thead {
+    display: none; 
+  }
+
+  table.table, 
+  table.table tbody, 
+  table.table tr, 
+  table.table td {
+    display: block; 
+    width: 100%;
+  }
+
+  table.table tr {
+    margin-bottom: 1rem; 
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    background: #fff;
+  }
+
+  table.table td {
+    text-align: left;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid #eee;
+  }
+
+}

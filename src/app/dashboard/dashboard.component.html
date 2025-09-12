@@ -1,0 +1,50 @@
+<section>
+    <div class="row">
+        <div class="col-md-2 col-12 mainsidebar bg-yellow">
+            <h2 class="fs-5">UMS</h2>
+            <div class="text-center">
+                <div class="w-75 text-center mx-auto rounded rounded-circle">
+                    <img src="assets/person.png" class="rounded rounded-circle main-img" alt="resImage">
+                </div>
+                <h3 class="fs-5">{{userName}}</h3>
+                <p class="text-warning">Admin</p>
+            </div>
+            <div class="side-icons">
+                <ul>
+                    <li routerLink="/dashboard"  routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+                        <a class="menu-link">
+                            <img src="assets/home.png" alt="Home"> Home
+                        </a>
+                    </li>
+
+                    <li routerLink="/dashboard/users" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+                        <a class="menu-link">
+                            <img src="assets/save.png" alt="Users"> Users
+                        </a>
+                    </li>
+
+                    <li routerLink="/dashboard/users/add-user" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+                        <a class="menu-link">
+                            <img src="assets/cap.png" alt="Add User"> Add User
+                        </a>
+                    </li>
+
+                    <li routerLink="/dashboard/users/profile" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+                        <a class="menu-link">
+                            <img src="assets/dollar.png" alt="Profile"> Profile
+                        </a>
+                    </li>
+                     <li class="logout">
+                        <a class="menu-link">
+                            <i class="fa-solid fa-right-from-bracket"></i>logout 
+                        </a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+        <div class="col-md-10 col-12 content">
+            <router-outlet></router-outlet>
+        </div>
+    </div>
+</section>

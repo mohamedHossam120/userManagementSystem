@@ -1,0 +1,57 @@
+.main {
+    background: linear-gradient(rgba(254, 175, 0, 1), rgba(248, 212, 66, 1));
+}
+
+.login {
+    background-color: rgba(255, 255, 255, 1);
+    width: max-content;
+    padding: 40px;
+    border-radius: 15px;
+    width: 500px;
+}
+
+.title {
+  position: relative;
+  padding-left: 15px; 
+  font-size: 20px;
+  font-weight: bold;
+  text-align: start;
+}
+
+.title::before {
+  content: "";
+  position: absolute;
+  left: 0;          
+  top: 0;
+  width: 4px;       
+  height: 100%;     
+  background-color: rgba(248, 212, 66, 1);
+  border-radius: 5px;
+}
+.btn-warning{
+    color: white;
+}
+.sign{
+    font-weight: bold;
+    font-size: 22px;
+}
+.paragraph{
+    color: rgba(108, 108, 108);
+    font-size: 14px;
+}
+.danger{
+    height: max-content;
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(252, 159, 159);
+    border-radius: 10px;
+}
+.danger span{
+    display: block;
+    text-align: left;
+    font-weight: bold;
+}
+.btn-warning{
+    margin-top: 12px;
+}
+

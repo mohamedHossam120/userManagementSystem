@@ -1,1 +1,58 @@
-<p>add-edit-users works!</p>
+<div class="container">
+    <div class="row">
+        <h2 class="mt-2 fs-4">{{userId?'Edit':'Add'}} Users</h2>
+        <hr>
+        <div class="col-md-10 mx-auto mt-5">
+            <div class="add-form rounded rounded-4 shadow-lg p-5">
+                <form [formGroup]="userForm" (ngSubmit)="onSendDate(userForm)">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="username" class="form-label">Firstname</label>
+                                <input type="text" class="form-control" formControlName="firstName" name="firstName" id="username" placeholder="Enter your username">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="username" class="form-label">Lastname</label>
+                                <input type="text" formControlName="lastName" name="lastName" class="form-control" id="username" placeholder="Enter your username">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="username" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="username"
+                                    placeholder="Enter your username" formControlName="email" name="email">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="username" class="form-label">Age</label>
+                                <input type="number" class="form-control" id="username" formControlName="age" name="age" placeholder="Enter your username">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="username" class="form-label">Phonenumber</label>
+                                <input type="tel" class="form-control" id="username" formControlName="phone" name="phone" placeholder="(02)01xxx">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label for="username" class="form-label">Birthdate</label>
+                                <input type="text" class="form-control" id="username" formControlName="birthDate" name="birthDate" placeholder="1-1-1999">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-center mt-3">
+                        <button class="btn btn-warning w-50">Save</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

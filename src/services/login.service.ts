@@ -9,7 +9,7 @@ import { Observable } from 'rxjs';
 export class LoginService {
   constructor(private _httpClient: HttpClient) { }
   login(data: FormGroup): Observable<any> {
-    return this._httpClient.post('https://dummyjson.com/auth/login', data)
+    return this._httpClient.post('auth/login', data)
   }
 
 }

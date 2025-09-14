@@ -9,8 +9,7 @@ const routes: Routes = [
   { path: '', component: UsersComponent },
   { path: 'add-user', component: AddEditUsersComponent },
   { path: 'edit/:id', component: AddEditUsersComponent },
-  { path: 'profile', component:ProfileComponent },
-
+  { path: 'user/me', component:ProfileComponent },
 ];
 
 @NgModule({

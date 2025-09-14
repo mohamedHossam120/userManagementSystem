@@ -24,5 +24,19 @@ export class UsersComponent implements OnInit {
         console.log('complete');
       }
     })
+    
+  }
+  deleteUser(id:number){
+    this.userservice.deleteUser(id).subscribe({
+      next:(res)=>{
+        console.log('delete done !')
+      },
+      error:(res)=>{
+        console.log("err");
+      },
+      complete:()=>{
+        console.log("complete");
+      }
+    })
   }
 }

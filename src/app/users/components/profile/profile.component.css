@@ -1,0 +1,10 @@
+.inp{
+    background-color: whitesmoke;
+    padding: 10px;
+    border-radius: 5px;
+    width: 300px;
+}
+.image{
+    width: 100px;
+    border-radius: 50%;
+}
